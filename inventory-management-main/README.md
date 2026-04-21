@@ -99,4 +99,8 @@ To stop the servers, press Ctrl+C in each terminal window.
 
 ---
 
+## Repository
+
+This project is hosted as **Basecamp Repo** on GitHub.
+
 **Note:** Demo application with in-memory data. Not production-ready without database, authentication, and security implementation.
